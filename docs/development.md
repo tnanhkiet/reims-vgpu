@@ -62,7 +62,6 @@ docs/
                             arms, the video crate and the open bugs
 vendor/qemu/                QEMU with the reims-graphics device on
                             reims-vgpu (submodule)
-assets/readme/              the README's screenshots
 LICENSE                     the license, and LICENSES/ its texts (README.md, License)
 ```
 
